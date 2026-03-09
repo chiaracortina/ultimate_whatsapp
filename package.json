@@ -1,0 +1,20 @@
+{
+  "name": "ultimatewapt-backend",
+  "version": "1.0.0",
+  "description": "WhatsApp Web.js backend to connect your Lovable UI to real WhatsApp",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.26.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

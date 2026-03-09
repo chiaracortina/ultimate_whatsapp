@@ -1,0 +1,9 @@
+node_modules
+.wwebjs_auth
+.wwebjs_cache
+.env
+.git
+*.log
+README.md
+LOVABLE-INTEGRATION.md
+RAILWAY.md
